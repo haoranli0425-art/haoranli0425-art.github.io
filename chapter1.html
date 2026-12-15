@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 1 | Haoran Li</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F7F8FA;
+            color: #263238;
+        }
+
+        nav {
+            background-color: #172B4D;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #AFCBFF;
+        }
+
+        .dropdown {
+            display: inline-block;
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: white;
+            min-width: 160px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            z-index: 999;
+        }
+
+        .dropdown-content a {
+            color: #172B4D;
+            padding: 12px 16px;
+            display: block;
+            margin: 0;
+            text-align: left;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #EAF0F8;
+            color: #172B4D;
+        }
+
+        .dropdown:hover .dropdown-content,
+        .dropdown:focus-within .dropdown-content {
+            display: block;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 25px;
+        }
+
+        .content {
+            background-color: white;
+            padding: 35px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            color: #172B4D;
+        }
+
+        footer {
+            background-color: #172B4D;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <a href="index.html">Essays ▾</a>
+            <div class="dropdown-content">
+                <a href="chapter1.html">Chapter 1</a>
+                <a href="chapter2.html">Chapter 2</a>
+                <a href="chapter3.html">Chapter 3</a>
+            </div>
+        </div>
+
+        <a href="index.html#reflections">Reflections</a>
+        <a href="index.html#about">About</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="content">
+            <h1>Chapter 1</h1>
+
+            <p>Welcome to Chapter 1 of my English 111 Portfolio.</p>
+
+            <h2>My Essay</h2>
+            <p>My writing will be displayed here.</p>
+
+            <h2>Reflection</h2>
+            <p>My reflection will be displayed here.</p>
+
+            <a href="index.html">← Back to Home</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Haoran Li | English 111 Portfolio | Fall 2026</p>
+    </footer>
+
+</body>
+</html>
