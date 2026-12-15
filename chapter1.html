@@ -8,215 +8,166 @@
     <title>Chapter 1 | Haoran Li</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #F7F8FA;
+            background-color: #f5f6fa;
             color: #263238;
+            line-height: 1.6;
         }
 
-        nav {
-            background-color: #172B4D;
-            padding: 18px;
+        header {
+            background-color: #243b53;
+            color: white;
+            padding: 45px 20px;
             text-align: center;
         }
 
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            color: #d9e2ec;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: white;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
         nav a {
-            color: white;
+            color: #243b53;
             text-decoration: none;
-            margin: 0 20px;
-            font-size: 16px;
+            margin: 0 15px;
             font-weight: bold;
         }
 
         nav a:hover {
-            color: #AFCBFF;
+            color: #486581;
         }
 
-        .dropdown {
-            display: inline-block;
-            position: relative;
+        main {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
         }
 
-        .dropdown-content {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
+        .intro {
+            margin-bottom: 30px;
+        }
+
+        .assignment {
             background-color: white;
-            min-width: 160px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-            z-index: 999;
-        }
-
-        .dropdown-content a {
-            color: #172B4D;
-            padding: 12px 16px;
-            display: block;
-            margin: 0;
-            text-align: left;
-        }
-
-        .dropdown-content a:hover {
-            background-color: #EAF0F8;
-            color: #172B4D;
-        }
-
-        .dropdown:hover .dropdown-content,
-        .dropdown:focus-within .dropdown-content {
-            display: block;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 50px auto;
-            padding: 0 25px;
-        }
-
-        .content {
-            background-color: white;
-            padding: 35px;
+            padding: 22px;
+            margin-bottom: 18px;
             border-radius: 10px;
+            border: 1px solid #e5e7eb;
         }
 
-        h1, h2, h3 {
-            color: #172B4D;
-        }
-
-        .assignment-card {
-            background-color: #F7F8FA;
-            border: 1px solid #E1E5EB;
-            padding: 25px;
-            border-radius: 10px;
-            margin: 20px 0;
-        }
-
-        .assignment-card p {
-            line-height: 1.6;
+        .assignment h3 {
+            margin-top: 0;
+            color: #243b53;
         }
 
         .pdf-link {
             display: inline-block;
-            background-color: #172B4D;
-            color: white;
-            padding: 12px 20px;
-            border-radius: 6px;
-            text-decoration: none;
             margin-top: 8px;
+            padding: 9px 16px;
+            background-color: #243b53;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
         }
 
         .pdf-link:hover {
-            background-color: #294875;
+            background-color: #486581;
         }
 
         footer {
-            background-color: #172B4D;
-            color: white;
             text-align: center;
-            padding: 20px;
-            margin-top: 50px;
-        }
-
-        @media (max-width: 600px) {
-            nav a {
-                margin: 8px;
-                display: inline-block;
-            }
-
-            .content {
-                padding: 22px;
-            }
+            padding: 25px;
+            color: #627d98;
+            font-size: 14px;
         }
     </style>
 </head>
 
 <body>
 
+    <header>
+        <h1>Chapter 1</h1>
+        <p>My English 111 Portfolio</p>
+    </header>
+
     <nav>
         <a href="index.html">Home</a>
-
-        <div class="dropdown">
-            <a href="index.html">Essays ▾</a>
-            <div class="dropdown-content">
-                <a href="chapter1.html">Chapter 1</a>
-                <a href="chapter2.html">Chapter 2</a>
-                <a href="chapter3.html">Chapter 3</a>
-            </div>
-        </div>
-
-        <a href="index.html#reflections">Reflections</a>
-        <a href="index.html#about">About</a>
+        <a href="chapter1.html">Chapter 1</a>
     </nav>
 
-    <div class="container">
+    <main>
 
-        <div class="content">
-
-            <h1>Chapter 1</h1>
-            <p>English 111 | Fall 2026</p>
-
-            <h2>My English Assignments</h2>
-
+        <section class="intro">
+            <h2>Chapter 1: My Writing</h2>
             <p>
-                This chapter contains some of my English assignments,
-                reading reflections, and annotations from this semester.
+                This page includes some of my assignments and reading
+                reflections from English 111 during the fall semester.
+                These works show my learning and progress as a writer.
             </p>
+        </section>
 
-            <div class="assignment-card">
-                <h3>01. English Homework 1</h3>
-                <p>My thoughts about AI and an analysis of "The Veldt".</p>
-                <a class="pdf-link"
-                   href="English%20HW%201%20Haoran%20Li%208_22_2026%20(1).pdf"
-                   target="_blank">View PDF</a>
-            </div>
+        <section class="assignment">
+            <h3>1. English Homework 1</h3>
+            <p>My first English homework assignment.</p>
+            <a class="pdf-link"
+               href="English%20HW%201%20%20%20%20%20%20Haoran%20Li%20%20%20%20%20%20%20%20%208_22_2026%20(1).pdf"
+               target="_blank">View PDF</a>
+        </section>
 
-            <div class="assignment-card">
-                <h3>02. Reading Reflection 3</h3>
-                <p>My third reading reflection.</p>
-                <a class="pdf-link"
-                   href="Unit%201.%2010_30.%20Li%20-%20Reading%20Reflection%203%20Haoran%20Li%20(1).pdf"
-                   target="_blank">View PDF</a>
-            </div>
+        <section class="assignment">
+            <h3>2. Reading Reflection 3</h3>
+            <p>A reading reflection from Unit 1.</p>
+            <a class="pdf-link"
+               href="Unit%201.%2010_30.%20Li%20-%20Reading%20Reflection%203%20%20Haoran%20Li%20(1).pdf"
+               target="_blank">View PDF</a>
+        </section>
 
-            <div class="assignment-card">
-                <h3>03. Reading Reflection 4</h3>
-                <p>My fourth reading reflection.</p>
-                <a class="pdf-link"
-                   href="Unit%201.%2010_30.%20Li%20-%20Reading%20Reflection%204%20Haoran%20Li%20(2).pdf"
-                   target="_blank">View PDF</a>
-            </div>
+        <section class="assignment">
+            <h3>3. Reading Reflection 4</h3>
+            <p>Another reading reflection from Unit 1.</p>
+            <a class="pdf-link"
+               href="Unit%201.%2010_30.%20Li%20-%20Reading%20Reflection%204%20Haoran%20Li%20(2).pdf"
+               target="_blank">View PDF</a>
+        </section>
 
-            <div class="assignment-card">
-                <h3>04. Disability as Illness</h3>
-                <p>My writing assignment about disability and illness.</p>
-                <a class="pdf-link"
-                   href="Unit%201.%2010_30.%20Li%20-%20Disability%20as%20Illness.pdf"
-                   target="_blank">View PDF</a>
-            </div>
+        <section class="assignment">
+            <h3>4. Too Late to Die Young Annotation</h3>
+            <p>My annotation work for the reading.</p>
+            <a class="pdf-link"
+               href="Too%20Late%20To%20Die%20Young%20Annotation.pdf"
+               target="_blank">View PDF</a>
+        </section>
 
-            <div class="assignment-card">
-                <h3>05. Too Late To Die Young</h3>
-                <p>My reading annotation.</p>
-                <a class="pdf-link"
-                   href="Too%20Late%20To%20Die%20Young%20Annotation.pdf"
-                   target="_blank">View PDF</a>
-            </div>
+        <section class="assignment">
+            <h3>5. Disability as Illness</h3>
+            <p>A reading and writing assignment about disability.</p>
+            <a class="pdf-link"
+               href="Unit%201.%2010_30.%20Li%20-%20Disability%20as%20Illness.pdf"
+               target="_blank">View PDF</a>
+        </section>
 
-            <h2>Reflection</h2>
-
-            <p>
-                I will add my reflection about my writing and
-                learning experiences in this chapter.
-            </p>
-
-            <a href="index.html">← Back to Home</a>
-
-        </div>
-
-    </div>
+    </main>
 
     <footer>
-        <p>Haoran Li | English 111 Portfolio | Fall 2026</p>
+        <p>Haoran Li | English 111 | Fall 2026</p>
     </footer>
 
 </body>
