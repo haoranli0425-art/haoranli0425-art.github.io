@@ -79,8 +79,34 @@
             border-radius: 10px;
         }
 
-        h1, h2 {
+        h1, h2, h3 {
             color: #172B4D;
+        }
+
+        .assignment-card {
+            background-color: #F7F8FA;
+            border: 1px solid #E1E5EB;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .assignment-card p {
+            line-height: 1.6;
+        }
+
+        .pdf-link {
+            display: inline-block;
+            background-color: #172B4D;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 8px;
+        }
+
+        .pdf-link:hover {
+            background-color: #294875;
         }
 
         footer {
@@ -89,6 +115,17 @@
             text-align: center;
             padding: 20px;
             margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .content {
+                padding: 22px;
+            }
         }
     </style>
 </head>
@@ -114,17 +151,66 @@
     <div class="container">
 
         <div class="content">
+
             <h1>Chapter 1</h1>
+            <p>English 111 | Fall 2026</p>
 
-            <p>Welcome to Chapter 1 of my English 111 Portfolio.</p>
+            <h2>My English Assignments</h2>
 
-            <h2>My Essay</h2>
-            <p>My writing will be displayed here.</p>
+            <p>
+                This chapter contains some of my English assignments,
+                reading reflections, and annotations from this semester.
+            </p>
+
+            <div class="assignment-card">
+                <h3>01. English Homework 1</h3>
+                <p>My thoughts about AI and an analysis of "The Veldt".</p>
+                <a class="pdf-link"
+                   href="English%20HW%201%20Haoran%20Li%208_22_2026%20(1).pdf"
+                   target="_blank">View PDF</a>
+            </div>
+
+            <div class="assignment-card">
+                <h3>02. Reading Reflection 3</h3>
+                <p>My third reading reflection.</p>
+                <a class="pdf-link"
+                   href="Unit%201.%2010_30.%20Li%20-%20Reading%20Reflection%203%20Haoran%20Li%20(1).pdf"
+                   target="_blank">View PDF</a>
+            </div>
+
+            <div class="assignment-card">
+                <h3>03. Reading Reflection 4</h3>
+                <p>My fourth reading reflection.</p>
+                <a class="pdf-link"
+                   href="Unit%201.%2010_30.%20Li%20-%20Reading%20Reflection%204%20Haoran%20Li%20(2).pdf"
+                   target="_blank">View PDF</a>
+            </div>
+
+            <div class="assignment-card">
+                <h3>04. Disability as Illness</h3>
+                <p>My writing assignment about disability and illness.</p>
+                <a class="pdf-link"
+                   href="Unit%201.%2010_30.%20Li%20-%20Disability%20as%20Illness.pdf"
+                   target="_blank">View PDF</a>
+            </div>
+
+            <div class="assignment-card">
+                <h3>05. Too Late To Die Young</h3>
+                <p>My reading annotation.</p>
+                <a class="pdf-link"
+                   href="Too%20Late%20To%20Die%20Young%20Annotation.pdf"
+                   target="_blank">View PDF</a>
+            </div>
 
             <h2>Reflection</h2>
-            <p>My reflection will be displayed here.</p>
+
+            <p>
+                I will add my reflection about my writing and
+                learning experiences in this chapter.
+            </p>
 
             <a href="index.html">← Back to Home</a>
+
         </div>
 
     </div>
