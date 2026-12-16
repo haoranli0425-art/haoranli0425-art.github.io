@@ -1,173 +1,208 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chapter 2 | Haoran Li</title>
-
     <style>
+        * { box-sizing: border-box; }
+
         body {
-            margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
-            color: #333;
+            background-color: #f5f6fa;
+            color: #263238;
+            margin: 0;
+            line-height: 1.6;
         }
 
         header {
-            background-color: #17365d;
+            background-color: #243b53;
             color: white;
+            padding: 50px 20px;
             text-align: center;
-            padding: 35px 20px;
         }
+
+        header h1 { font-size: 38px; margin: 0 0 10px; }
+        header p { color: #d9e2ec; margin: 0; }
 
         nav {
             background-color: white;
+            padding: 16px;
             text-align: center;
-            padding: 15px;
+            border-bottom: 1px solid #e0e0e0;
         }
 
         nav a {
-            color: #17365d;
+            color: #243b53;
             text-decoration: none;
-            margin: 0 15px;
+            margin: 0 14px;
             font-weight: bold;
         }
 
+        nav a:hover { text-decoration: underline; }
+
         main {
             max-width: 850px;
-            margin: 30px auto;
+            margin: 40px auto;
             padding: 0 20px;
         }
 
-        .card {
-            background: white;
-            padding: 25px;
+        .intro { margin-bottom: 30px; }
+
+        .assignment {
+            background-color: white;
+            padding: 24px;
             margin-bottom: 20px;
             border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border: 1px solid #e5e7eb;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
         }
 
-        .button {
+        .assignment h2 {
+            color: #243b53;
+            margin-top: 0;
+        }
+
+        .pdf-link {
             display: inline-block;
-            background-color: #17365d;
+            background-color: #243b53;
             color: white;
-            padding: 10px 18px;
-            border-radius: 5px;
             text-decoration: none;
-            margin-top: 10px;
+            padding: 10px 18px;
+            border-radius: 6px;
+            margin-top: 8px;
         }
 
-        .button:hover {
-            background-color: #28558a;
-        }
+        .pdf-link:hover { background-color: #486581; }
 
         footer {
             text-align: center;
-            padding: 20px;
-            color: #666;
+            color: #627d98;
+            padding: 25px;
         }
 
         @media (max-width: 600px) {
-            nav a {
-                display: inline-block;
-                margin: 8px;
-            }
+            nav a { display: inline-block; margin: 6px; }
+            header h1 { font-size: 30px; }
         }
     </style>
 </head>
 
 <body>
+<header>
+    <h1>Chapter 2</h1>
+    <p>Reading, Writing, and Critical Thinking</p>
+</header>
 
-    <header>
-        <h1>Chapter 2</h1>
-        <p>My English 111 Portfolio</p>
-    </header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="chapter1.html">Chapter 1</a>
+    <a href="chapter2.html">Chapter 2</a>
+    <a href="chapter3.html">Chapter 3</a>
+</nav>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="chapter1.html">Chapter 1</a>
-        <a href="chapter2.html">Chapter 2</a>
-        <a href="chapter3.html">Chapter 3</a>
-    </nav>
+<main>
+    <section class="intro">
+        <h2>Chapter 2: Reading, Writing, and Critical Thinking</h2>
+        <p>
+            This chapter includes my work from Unit 2. Through different
+            reading reflections, discussions, and writing assignments,
+            I practiced explaining my ideas and supporting them with evidence.
+        </p>
+    </section>
 
-    <main>
+    <div class="assignment">
+        <h2>Essay 2: Final Draft</h2>
+        <p>
+            This is the final version of my second essay, showing how I
+            developed and organized my ideas throughout the writing process.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Essay%202%20%20(2).pdf">
+            View Final Essay
+        </a>
+    </div>
 
-        <div class="card">
-            <h2>Chapter 2: Language</h2>
-            <p>
-                This chapter includes my Unit 2 assignments from this semester.
-                This chapter is about the language, and as a non-native speaker of English,
-                I think all of the paragraph this unite is pretty fun, and I learn a lot of ideas I never thought about before from this chapter.
-                Also, I start understand the memo and the draft is important during I wrote the essay 2 in this chapter. 
-            </p>
-        </div>
+    <div class="assignment">
+        <h2>Writing Reflection 8</h2>
+        <p>
+            In this reflection, I thought about my writing process
+            and the ways I could improve my work.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Writing%20Reflection%208%20(1).pdf">
+            View PDF
+        </a>
+    </div>
 
-        <div class="card">
-            <h2>Writing Reflection 8</h2>
-            <p>
-                This reflection shows my thoughts and responses to Code Switching
-            </p>
-            <a class="button"
-               href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Writing%20Reflection%208%20(1).pdf">
-               View PDF
-            </a>
-        </div>
+    <div class="assignment">
+        <h2>Writing Reflection 9</h2>
+        <p>
+            This reflection helped me continue thinking about my
+            writing development and the choices I made as a writer.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Writing%20Reflection%209%20(1).pdf">
+            View PDF
+        </a>
+    </div>
 
-        <div class="card">
-            <h2>Writing Reflection 9</h2>
-            <p>
-                This assignment teach me to discover the beauty of the language.
-                from the course readings.
-            </p>
-            <a class="button"
-               href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Writing%20Reflection%209%20(1).pdf">
-               View PDF
-            </a>
-        </div>
+    <div class="assignment">
+        <h2>Writing Reflection 10</h2>
+        <p>
+            In this reflection, I continued developing my ability
+            to explain and support my thoughts in writing.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Writing%20Reflection%2010.pdf">
+            View PDF
+        </a>
+    </div>
 
-        <div class="card">
-            <h2>Student-Led Discussion: The End of Nature</h2>
-            <p>
-                This assignment focused on The End of Nature and ideas
-                about the relationship between humans and the environment.
-            </p>
-            <a class="button"
-               href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Student%20Lead%20Discussion_%20the%20End%20of%20Nature%20(1).pdf">
-               View PDF
-            </a>
-        </div>
+    <div class="assignment">
+        <h2>Student Lead Discussion: The End of Nature</h2>
+        <p>
+            This assignment includes my work for a student-led discussion
+            about the relationship between humans and nature.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Student%20Lead%20Discussion_%20the%20End%20of%20Nature%20(1).pdf">
+            View PDF
+        </a>
+    </div>
 
-        <div class="card">
-            <h2>Student-Led Discussion 8</h2>
-            <p>
-                This document contains my work for a student-led
-                class discussion.
-            </p>
-            <a class="button"
-               href="https://github.com/haoranli0425-art/haoranli0425-art.github.io/blob/main/Li.%201pm.%20Unit%202%20-%20Student%20Lead%20Discussion%208%20%20%20Alves%20Li.docx">
-               View DOCX
-            </a>
-        </div>
+    <div class="assignment">
+        <h2>Student Lead Discussion 8</h2>
+        <p>
+            This document contains my preparation and ideas for
+            another student-led discussion.
+        </p>
+        <a class="pdf-link" href="https://github.com/haoranli0425-art/haoranli0425-art.github.io/blob/main/Li.%201pm.%20Unit%202%20-%20Student%20Lead%20Discussion%208%20%20%20Alves%20Li.docx">
+            View Document
+        </a>
+    </div>
 
-        <div class="card">
-            <h2>Mind Graph: Hard Tomatoes, Hard Times</h2>
-            <p>
-                This mind graph organizes important ideas and connections
-                from Hard Tomatoes, Hard Times.
-            </p>
-            <a class="button"
-               href="https://haoranli0425-art.github.io/English%20mind%20graph%20Hard%20Tomatoes%2C%20Hard%20Times(1).pdf">
-               View PDF
-            </a>
-        </div>
+    <div class="assignment">
+        <h2>Hard Tomatoes, Hard Times Mind Map</h2>
+        <p>
+            This mind map helped me organize the main ideas and connections
+            from the reading.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/English%20mind%20graph%20Hard%20Tomatoes%2C%20Hard%20Times(1).pdf">
+            View PDF
+        </a>
+    </div>
 
-    </main>
+    <div class="assignment">
+        <h2>Extended Essay 2</h2>
+        <p>
+            This assignment shows my extended writing and research
+            from Unit 2.
+        </p>
+        <a class="pdf-link" href="https://haoranli0425-art.github.io/Li.%201pm.%20Unit%202%20-%20Extended%20Essay%202%20(1).pdf">
+            View PDF
+        </a>
+    </div>
+</main>
 
-    <footer>
-        Haoran Li | English 111 | Fall 2026
-    </footer>
-
+<footer>
+    <p>Haoran Li | English 111 Portfolio | Fall 2026</p>
+</footer>
 </body>
 </html>
