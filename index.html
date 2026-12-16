@@ -11,246 +11,140 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background-color: #F7F8FA;
-            color: #263238;
+            background-color: #f4f6f9;
+            color: #333;
         }
 
-        /* Navigation Bar */
-        nav {
-            background-color: #172B4D;
-            padding: 18px;
+        header {
+            background-color: #17365d;
+            color: white;
             text-align: center;
-            position: relative;
+            padding: 55px 20px;
+        }
+
+        nav {
+            background-color: white;
+            text-align: center;
+            padding: 18px;
         }
 
         nav a {
-            color: white;
+            color: #17365d;
             text-decoration: none;
-            margin: 0 20px;
-            font-size: 16px;
+            margin: 0 15px;
             font-weight: bold;
         }
 
         nav a:hover {
-            color: #AFCBFF;
+            color: #4b83bd;
         }
 
-        /* Dropdown Menu */
-        .dropdown {
-            display: inline-block;
-            position: relative;
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 0 20px;
         }
 
-        .dropdown-content {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            background-color: white;
-            min-width: 160px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-            z-index: 999;
-            text-align: left;
-        }
-
-        .dropdown-content a {
-            color: #172B4D;
-            padding: 12px 16px;
-            display: block;
-            margin: 0;
-        }
-
-        .dropdown-content a:hover {
-            background-color: #EAF0F8;
-            color: #172B4D;
-        }
-
-        .dropdown:hover .dropdown-content,
-        .dropdown:focus-within .dropdown-content {
-            display: block;
-        }
-
-        /* Main Content */
-        .container {
-            max-width: 900px;
-            margin: 50px auto;
-            padding: 0 25px;
-        }
-
-        .hero {
-            background-color: white;
-            padding: 40px;
-            border-radius: 10px;
-            margin-bottom: 35px;
-        }
-
-        h1 {
-            color: #172B4D;
-            font-size: 36px;
-        }
-
-        h2 {
-            color: #172B4D;
-            margin-top: 30px;
-        }
-
-        h3 {
-            color: #334E68;
-        }
-
-        .essay {
-            background-color: white;
+        .card {
+            background: white;
             padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-            scroll-margin-top: 25px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         }
 
-        .essay a {
-            color: #315A91;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .essay a:hover {
-            text-decoration: underline;
-        }
-
-        section {
-            scroll-margin-top: 25px;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #172B4D;
+        .button {
+            display: inline-block;
+            background-color: #17365d;
             color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 50px;
+            padding: 11px 19px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 10px;
         }
 
-        /* Mobile Layout */
+        .button:hover {
+            background-color: #28558a;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+        }
+
         @media (max-width: 600px) {
-            nav {
-                line-height: 2.5;
-            }
-
             nav a {
-                margin: 0 8px;
-            }
-
-            .container {
-                margin: 25px auto;
-            }
-
-            .hero {
-                padding: 25px;
-            }
-
-            h1 {
-                font-size: 28px;
+                display: inline-block;
+                margin: 8px;
             }
         }
     </style>
-
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
+    <header>
+        <h1>Hello, I'm Haoran Li!</h1>
+        <p>Welcome to my English 111 Portfolio</p>
+        <p>Fall 2026 | SCGSSM</p>
+    </header>
+
     <nav>
-        <a href="#home">Home</a>
-
-        <div class="dropdown">
-            <a href="#essays" class="dropbtn">Essays ▾</a>
-
-            <div class="dropdown-content">
-                <a href="chapter1.html">Chapter 1</a>
-                <a href="chapter2.html">Chapter 2</a>
-                <a href="chapter3.html">Chapter 3</a>
-            </div>
-        </div>
-
-        <a href="#reflections">Reflections</a>
-        <a href="#about">About</a>
+        <a href="index.html">Home</a>
+        <a href="chapter1.html">Chapter 1</a>
+        <a href="chapter2.html">Chapter 2</a>
+        <a href="chapter3.html">Chapter 3</a>
     </nav>
 
+    <main>
 
-    <!-- Main Content -->
-    <div class="container">
-
-        <!-- Home -->
-        <section class="hero" id="home">
-            <h1>Hello, I'm Haoran Li!</h1>
-            <h2>English 111 Portfolio</h2>
-            <p>
-                Welcome to my personal English Portfolio.
-                This website contains my writing and learning
-                experiences from English 111.
-            </p>
-        </section>
-
-
-        <!-- About -->
-        <section id="about">
+        <div class="card">
             <h2>About This Portfolio</h2>
             <p>
-                This portfolio shows my writing progress
-                throughout the semester. It includes my essays,
-                revisions, and reflections.
+                Welcome to my English 111 portfolio!
+                This website contains some of my assignments,
+                essays, reading reflections, and class projects
+                from the fall semester.
             </p>
-        </section>
-
-
-        <!-- Essays -->
-        <section id="essays">
-            <h2>My Essays</h2>
-
-            <div class="essay" id="chapter1">
-                <h3>Chapter 1 - Essay 1</h3>
-                <p>My first essay of the semester.</p>
-                <a href="https://write.ellipsus.com/edit/0603bbba-da87-4ccb-be3e-ed8e56651fea/draft/abb11c11-6eac-4bf3-885e-c092ddf46dc8"
-                   target="_blank" rel="noopener noreferrer">
-                    Visit Essay 1
-                </a>
-            </div>
-
-            <div class="essay" id="chapter2">
-                <h3>Chapter 2 - Essay 2</h3>
-                <p>My second essay of the semester.</p>
-                <a href="https://write.ellipsus.com/edit/58dead2c-7752-40f1-a1f6-147ab0076987/draft/e2ae130c-76d0-47f6-8da0-339d2ece6ce7"
-                   target="_blank" rel="noopener noreferrer">
-                    Visit Essay 2
-                </a>
-            </div>
-
-            <div class="essay" id="chapter3">
-                <h3>Chapter 3 - Essay 3</h3>
-                <p>My third essay of the semester.</p>
-                <a href="https://docs.google.com/document/d/1dgTeHX2Y4Cyb6sEn27ifz2FTbSzLcmJT6YQtON0Nrsk/edit?tab=t.0"
-                   target="_blank" rel="noopener noreferrer">
-                    Visit Essay 3
-                </a>
-            </div>
-
-        </section>
-
-
-        <!-- Reflections -->
-        <section id="reflections">
-            <h2>Reflections</h2>
             <p>
-                My reflections on the writing process
-                and what I learned this semester.
+                Each chapter represents a different part of my
+                learning and writing experience.
             </p>
-        </section>
+        </div>
 
-    </div>
+        <div class="card">
+            <h2>Chapter 1: My Writing</h2>
+            <p>
+                My early assignments, reading reflections,
+                and writing activities from English 111.
+            </p>
+            <a class="button" href="chapter1.html">Explore Chapter 1</a>
+        </div>
 
+        <div class="card">
+            <h2>Chapter 2: Reading, Writing, and Critical Thinking</h2>
+            <p>
+                Unit 2 reading reflections, student-led discussions,
+                and mind maps.
+            </p>
+            <a class="button" href="chapter2.html">Explore Chapter 2</a>
+        </div>
 
-    <!-- Footer -->
+        <div class="card">
+            <h2>Chapter 3: Nature and the Environment</h2>
+            <p>
+                My later writing assignments and projects about
+                nature, the environment, and human relationships
+                with the natural world.
+            </p>
+            <a class="button" href="chapter3.html">Explore Chapter 3</a>
+        </div>
+
+    </main>
+
     <footer>
-        <p>Haoran Li | English 111 Portfolio | Fall 2026</p>
+        Haoran Li | English 111 | Fall 2026
     </footer>
 
 </body>
